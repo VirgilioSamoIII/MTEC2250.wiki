@@ -24,3 +24,4 @@ The mood rating scale can be attached to the person's wrist where his/her pulse 
 
 # **One of the crucial parts I need**
 
+[[images/Switch.jpg]]
