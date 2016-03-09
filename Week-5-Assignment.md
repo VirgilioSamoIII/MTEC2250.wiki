@@ -19,9 +19,3 @@ The Lie Detector may be accurate in exposing people's intent but it will never t
 ## **How does it work?**
 
 The mood rating scale can be attached to the person's wrist where his/her pulse can be read. The device will then begin to compile a profile of that person and will note any and every change during the process. At least one minute will be enough to factor in every essential trait of that person. For example, heart rate, blood pressure, temperature, bodily fluid, etc. The purpose of the device is to tell you how good or bad the person's mood is and will give a rating between -10 and 10, worst to best respectively.  
-
-
-
-# **One of the crucial parts I need**
-
-[[images/Switch.jpg]]
