@@ -10,7 +10,7 @@ My project can best be used in research studies of the human mind and human inte
 
 ## **Why does this need to exist?**
 
-Honestly, we need to stop hating each other for stupid reasons or no reason at all. Just because a person may look, talk, or act a certain way doesn't mean that person is the way he/she is. This device can trump every rumor that people create about others so the device in a way can expose the person's true intentions depending the person's current state. No more he said she said.
+Honestly, we need to stop hating each other for stupid reasons or no reason at all. Just because a person may look, talk, or act a certain way doesn't mean that person is the way he/she is. This device can trump every rumor that people create about others so the device in a way can expose the person's true intentions depending on the person's current state. No more he said she said.
 
 ## **When will it be used?**
 
