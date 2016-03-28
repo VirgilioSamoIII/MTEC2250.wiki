@@ -1,0 +1,5 @@
+## My model for my Rating Scale
+
+This week, I have continued to create my desired model in Onshape. Although I am honestly not that great at 3D modeling and while people do give me some praise for my work, I guess I can say I'm average in comparison to other modelers. I did had prior experience with it in another 3D program called Blender and I first wanted to model there. However, Onshape proved much easier to manage. 
+
+I needed something to at least aid greatly in my project so the first thing in my mind was a switch. The purpose is to turn on and off my project either to have it independently power itself or in case something goes wrong. Unfortunately, much to my dismay, there were switches already ready to go and because of the time it takes to 3D print, I had no choice but to scrap my model completely. There was something else I could model and I do need something to carry my important parts. That is when it hit me. 
