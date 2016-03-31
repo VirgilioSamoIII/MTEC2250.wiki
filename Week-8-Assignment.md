@@ -1,0 +1,3 @@
+## Where the *bleep* are my orders?
+
+I thought my equipment and gear would arrive by now but it looks like it is taking longer than I hoped. In the meantime, I refreshed my basic skills of the Arduino and I hope that it will give me some insight on what my project is going to do. Don't get me wrong, I did thought about it a lot. It is that some of my intentions are a bit.....out of reach. I may not be good at engineering at the moment but it must be enough if I want to at least get the *bleeping* thing to work. Good thing I took careful notes though. Anyway, back to both the modeling and the Arduino.
