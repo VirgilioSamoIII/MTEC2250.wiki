@@ -25,4 +25,5 @@ Example
 
 * Read button
     * Increase counter for every pulse recorded by Heart Rate Monitor.
-         * LEDs will light up after one minute based on number of pulses and displays rating number on microview.  
+         * LEDs will light up after one minute based on number of pulses and displays rating number on microview.
+         * Microview will display an emotion based on current human condition.  
