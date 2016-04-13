@@ -22,4 +22,4 @@ The mood rating scale can be attached to the person's wrist where his/her pulse 
 
 # One of the parts I may or may not need.
 
-![](http://thepulseandsanctumlcie.weebly.com/uploads/8/8/4/5/8845322/362493_orig.jpg)
+![](http://imageontheweb.weebly.com/uploads/8/8/4/5/8845322/9048293_orig.jpg)
