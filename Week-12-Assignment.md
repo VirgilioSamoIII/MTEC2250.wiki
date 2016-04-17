@@ -6,7 +6,7 @@ The human heart. It is one of the most important internal organs of our lives. W
 
 ### What does the component do?
 
-Whoa. Hang on a moment, boys and girls. I was just getting to that. *clears throat* Anyway, this little gizmo records the number of beats, or pulses if you prefer, that occurs in a single minute. The optimal rate for any human is 60 beats per minute. In medical terms, it is an integrated signal conditioning block for ECG and other bio-potential measurement applications. It is designed to extract, amplify, and filter small bio-potential signals in the presence of noisy conditions, such as those created by motion or remote electrode placement.
+Whoa. Hang on a moment, boys and girls. I was just getting to that. *clears throat* Anyway, this little gizmo records the number of beats, or pulses if you prefer, that occurs in a single minute. The optimal rate for any human is 60 beats per minute. In medical terms, it is an integrated signal conditioning block for the electrocardiogram (ECG) and other bio-potential measurement applications. It is designed to extract, amplify, and filter small bio-potential signals in the presence of noisy conditions, such as those created by motion or remote electrode placement.
 
 ### How does the sensor work?
 
