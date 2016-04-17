@@ -1,9 +1,9 @@
-# My prototype for my project and what it does.
+# My possible prototypes for my project and what it does.
 
-http://www.physiotherapy-treatment.com/images/503xNx0-10-numerical-rating-scale.jpg.pagespeed.ic.1osj98Y2If.jpg
+Because I won't be able to actually make my project look like a working prototype, here are some images that represent my possible prototypes instead. 
 
-![](https://s3.amazonaws.com/DealGuardian/internal/frontpage-images/ratings-reviews.png)
+![](http://electrocardiogram.eu5.org/images/ekg%20monitors-2.jpg)
 
-![](https://2ecffd01e1ab3e9383f0-07db7b9624bbdf022e3b5395236d5cf8.ssl.cf4.rackcdn.com/Product-800x800/b64b810d-60ce-4137-8f65-0878410c78ae.jpg)
+![](http://cdn.instructables.com/F8L/JD5T/HOW0HQMZ/F8LJD5THOW0HQMZ.MEDIUM.jpg)
 
-https://lh3.googleusercontent.com/cnpQMJlRIywd7gwFs7DE6TtgR0_JhOlrgt8smp4q1PtSZylkMpD8MKT2fBZqabwnVMXfvw=s114
+![](http://cdn.instructables.com/FE8/I2WV/HOUG6HOS/FE8I2WVHOUG6HOS.MEDIUM.jpg)
