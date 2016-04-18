@@ -23,3 +23,25 @@ https://github.com/VirgilioSamoIII/MTEC2250/blob/master/Rating_Scale_Code_Plan.i
 ### Issues or Quirks?
 
 I can name a few right off the bat. I know for a fact that the coding part of the program will pose some difficulty as it may not work as intended. Another can be that my pad was placed incorrectly on one of the key locations and is not getting any readings. The building part of the project may get messy and if the wires or any of the components get tangled up with one another....well, I'm in for a world of *bleep*.
+
+## Links for other components needed for the rating scale.
+
+https://www.sparkfun.com/products/12650
+
+https://www.sparkfun.com/products/12970
+
+https://www.sparkfun.com/products/12969
+
+https://www.sparkfun.com/products/12923
+
+https://www.sparkfun.com/products/12924
+
+https://www.sparkfun.com/products/12614
+
+https://www.sparkfun.com/products/12757
+
+https://www.sparkfun.com/products/9856
+
+https://www.sparkfun.com/products/9855
+
+http://www.amazon.com/dp/B00ZWEFWO8?psc=1
