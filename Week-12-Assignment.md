@@ -18,7 +18,7 @@ The sensor itself cannot be used on its own. It needs the help of both sensor ca
 
 ### Getting Started Program
 
-
+https://github.com/VirgilioSamoIII/MTEC2250/blob/master/Rating_Scale_Code_Plan.ino
 
 ### Issues or Quirks?
 
