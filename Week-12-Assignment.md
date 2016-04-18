@@ -16,6 +16,10 @@ The sensor itself cannot be used on its own. It needs the help of both sensor ca
 
 ![](http://embedded-lab.com/blog/wp-content/uploads/2013/05/EasyPulseMeterSetup.jpg)
 
+### Getting Started Program
+
+
+
 ### Issues or Quirks?
 
 I can name a few right off the bat. I know for a fact that the coding part of the program will pose some difficulty as it may not work as intended. Another can be that my pad was placed incorrectly on one of the key locations and is not getting any readings. The building part of the project may get messy and if the wires or any of the components get tangled up with one another....well, I'm in for a world of *bleep*.
