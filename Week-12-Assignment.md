@@ -14,7 +14,7 @@ The sensor itself cannot be used on its own. It needs the help of both sensor ca
 
 ### Diagram of connecting to the Arduino
 
-![](http://embedded-lab.com/blog/wp-content/uploads/2013/05/EasyPulseMeterSetup.jpg)
+![](http://imageontheweb.weebly.com/uploads/8/8/4/5/8845322/6740516_orig.jpg)
 
 ### Getting Started Program
 
